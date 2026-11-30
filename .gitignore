@@ -1,0 +1,21 @@
+# Dependencies and generated files
+node_modules/
+dist/
+
+# Private user data
+data/
+uploads/
+*.sqlite*
+*.db*
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+npm-debug.log*
